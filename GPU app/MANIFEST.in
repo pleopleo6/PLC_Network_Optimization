@@ -1,0 +1,4 @@
+include src/kernels/*.cu
+include README.md
+include LICENSE
+include requirements.txt
