@@ -1,6 +1,6 @@
-# ⚡ OptiCon — PLC Network Concentrator Placement Optimization
+# OptiCon — PLC Network Concentrator Placement Optimization
 
-Optimal placement of data concentrators in Power Line Communication (PLC) networks using graph-based attenuation modeling and combinatorial optimization.
+Optimal placement of data concentrators in Power Line Communication networks using graph-based attenuation modeling and combinatorial optimization.
 
 ---
 
